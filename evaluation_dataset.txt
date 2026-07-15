@@ -1,0 +1,41 @@
+{
+  "description": "Evaluation dataset for the NASA Mission Intelligence RAG system. Each entry: a question, the mission metadata filter (or null to search all missions), a category, and the expected reference answer used for BLEU/ROUGE scoring in batch_evaluation.py.",
+  "questions": [
+    {
+      "category": "overview",
+      "mission": "apollo_11",
+      "question": "What was the primary objective of the Apollo 11 mission?",
+      "expected_answer": "Apollo 11's primary objective was to perform a crewed lunar landing and return safely to Earth. Neil Armstrong and Buzz Aldrin landed the lunar module Eagle in the Sea of Tranquility on July 20, 1969, while Michael Collins remained in lunar orbit aboard the command module Columbia."
+    },
+    {
+      "category": "emergency",
+      "mission": "apollo_13",
+      "question": "What problems did Apollo 13 encounter during its mission?",
+      "expected_answer": "Apollo 13 suffered an oxygen tank failure in the service module about 56 hours into the flight, reported by the crew as 'Houston, we've had a problem.' The failure caused a main B bus undervolt and loss of oxygen and electrical power in the command module, forcing the crew to abort the lunar landing, power down the command module, and use the lunar module Aquarius as a lifeboat."
+    },
+    {
+      "category": "disaster_analysis",
+      "mission": "challenger",
+      "question": "What happened to the Challenger shuttle during the STS-51L launch?",
+      "expected_answer": "Challenger broke apart approximately 73 seconds after liftoff during the STS-51L mission on January 28, 1986. Mission audio records normal calls such as 'go at throttle up' shortly before the loss of the vehicle and all seven crew members."
+    },
+    {
+      "category": "crew",
+      "mission": "apollo_11",
+      "question": "Who were the crew members of Apollo 11 and what were their roles?",
+      "expected_answer": "The Apollo 11 crew consisted of Neil Armstrong as commander, Michael Collins as command module pilot, and Edwin 'Buzz' Aldrin as lunar module pilot. Armstrong and Aldrin descended to the lunar surface while Collins piloted the command module in lunar orbit."
+    },
+    {
+      "category": "technical",
+      "mission": "apollo_13",
+      "question": "How did the Apollo 13 crew conserve power and consumables after the accident?",
+      "expected_answer": "After the accident, the crew powered down the command module and moved into the lunar module, which served as a lifeboat. Mission control developed power-down procedures to conserve electrical power, water, and oxygen, carefully managing consumables to last until reentry."
+    },
+    {
+      "category": "timeline",
+      "mission": "apollo_11",
+      "question": "When did Apollo 11 land on the Moon and when did the crew return to Earth?",
+      "expected_answer": "Apollo 11 launched on July 16, 1969, and the lunar module Eagle landed on the Moon on July 20, 1969. The crew splashed down in the Pacific Ocean on July 24, 1969, after an eight-day mission."
+    }
+  ]
+}

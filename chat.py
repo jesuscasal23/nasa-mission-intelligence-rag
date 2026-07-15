@@ -157,6 +157,7 @@ def main():
             st.stop()
         else:
             os.environ["CHROMA_OPENAI_API_KEY"] = openai_key
+            os.environ["OPENAI_API_KEY"] = openai_key
         
         # Model selection
         model_choice = st.selectbox(
@@ -168,6 +169,12 @@ def main():
         # Retrieval settings
         st.subheader("🔍 Retrieval Settings")
         n_docs = st.slider("Documents to retrieve", 1, 10, 3)
+        mission_filter = st.selectbox(
+            "Mission Filter",
+            options=["all", "apollo_11", "apollo_13", "challenger"],
+            format_func=lambda m: m.replace("_", " ").title(),
+            help="Restrict retrieval to a single mission, or search all"
+        )
         
         # Evaluation settings
         st.subheader("📊 Evaluation Settings")
@@ -214,7 +221,8 @@ def main():
                 docs_result = retrieve_documents(
                     collection, 
                     prompt, 
-                    n_docs
+                    n_docs,
+                    mission_filter
                 )
                 
                 # Format context

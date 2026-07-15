@@ -1,0 +1,7 @@
+category,question,response_relevancy,faithfulness,bleu,rouge
+overview,What was the primary objective of the Apollo 11 mission?,1.0,1.0,0.23768240335710886,0.33766233766233766
+emergency,What problems did Apollo 13 encounter during its mission?,0.9695014683272415,0.6666666666666666,0.031953559776874134,0.27972027972027974
+disaster_analysis,What happened to the Challenger shuttle during the STS-51L launch?,0.7071646377894355,1.0,0.020929373635196202,0.128
+crew,Who were the crew members of Apollo 11 and what were their roles?,0.9321524320616116,1.0,0.05220532511085332,0.42105263157894735
+technical,How did the Apollo 13 crew conserve power and consumables after the accident?,0.9857380659955952,1.0,0.14390234245509886,0.2368421052631579
+timeline,When did Apollo 11 land on the Moon and when did the crew return to Earth?,0.5068539887277087,0.75,0.15719414594825418,0.20689655172413796
